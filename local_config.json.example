@@ -1,0 +1,5 @@
+{
+  "TRIP_DB_DSN": "your-host:1521/your-service",
+  "TRIP_DB_USER": "your-readonly-user",
+  "TRIP_DB_PASSWORD": "replace-with-your-password"
+}

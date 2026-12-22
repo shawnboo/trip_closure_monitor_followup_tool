@@ -1,0 +1,5 @@
+# Python 3.10+ path used by the original launcher
+streamlit>=1.53,<2
+pandas>=2,<3
+oracledb>=2,<4
+streamlit-echarts==0.7.0
